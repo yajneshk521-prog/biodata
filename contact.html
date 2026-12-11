@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Hardik</title>
+<meta name="description" content="Resume and bio-data of Hardik, B.Tech Computer Science student.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600&family=Work+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">Hardik</a>
+<nav aria-label="Main">
+<a href="index.html">Home</a><a href="resume.html">Resume</a><a href="biodata.html">Bio-data</a><a href="contact.html">Contact</a>
+<button id="themeBtn" type="button" aria-label="Toggle dark or light theme">Theme</button>
+</nav>
+</header>
+<main>
+<h1>Contact</h1>
+<p class="lead">Send a message or write to <a href="mailto:hardik.panday@example.com">hardik.panday@example.com</a>.</p>
+<form id="contactForm" data-recipient="hardik.panday@example.com" novalidate>
+<label>Name<input name="name" type="text" autocomplete="name" required></label>
+<label>Email<input name="email" type="email" autocomplete="email" required></label>
+<label>Message<textarea name="message" rows="5" minlength="10" required></textarea></label>
+<button type="submit" class="btn" style="border:0">Send message</button>
+<p id="msg" class="msg" role="status" aria-live="polite"></p>
+</form>
+</main>
+<footer>&copy; 2026 Hardik. Built with HTML, CSS and JavaScript.</footer>
+<script src="script.js"></script>
+</body>
+</html>
